@@ -41,3 +41,5 @@ this array can contain the name of any file in vim/plugin-configs
 ## Adding Snippets
 
 ## Changing Colorscheme
+
+## Custom Splash Screen
