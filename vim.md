@@ -37,3 +37,7 @@ let g:exclude = ["easy-align.vim"]
 ```
 
 this array can contain the name of any file in vim/plugin-configs
+
+## Adding Snippets
+
+## Changing Colorscheme
