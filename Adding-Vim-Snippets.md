@@ -1,6 +1,6 @@
 # Adding Vim Snippets
 
-The dotfiles are already set up to allow adding your own snippets. Here is an example of adding a console log javascript snippet.
+The dotfiles are already set up to allow adding your own snippets. Here is an example of adding an example python snippet.
 
 Inside the `custom-configs` directory create a `custom-snips` directory and a file named `python.snippets`
 
