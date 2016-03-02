@@ -1,6 +1,6 @@
 # Custom Config Directory
 
-[Custom Config Directory](https://github.com/JarrodCTaylor/dotfiles/wiki/custom-config)
+- [Custom Config Directory](https://github.com/JarrodCTaylor/dotfiles/wiki/custom-config)
 
 # Vim Customization
 
